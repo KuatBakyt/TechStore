@@ -1,0 +1,46 @@
+h1 {
+  margin-bottom: 16px;
+  font-size: 24px;
+  color: #333;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.orders-table th {
+  background: #0078d4;
+  color: #fff;
+  font-weight: 600;
+}
+
+.orders-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.orders-table tr:hover {
+  background: #f1f7ff;
+}
+
+ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+li {
+  font-size: 14px;
+  color: #555;
+}
